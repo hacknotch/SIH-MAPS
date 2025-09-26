@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chennai-Jolarpettai Section",
+        "tracks": 2,
+        "section_id": "CHN-JPT-001"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2707, 13.0827],
+          [80.3000, 13.1000],
+          [80.3500, 13.1200],
+          [80.4000, 13.1400],
+          [78.5684, 12.9249]
+        ]
+      }
+    }
+  ]
+}

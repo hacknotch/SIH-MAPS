@@ -1,0 +1,16 @@
+# Core optimization and web framework
+flask==2.3.3
+pulp==2.7.0
+
+# Data processing and numerical computation
+pandas==2.0.3
+numpy==1.24.3
+
+# JSON and data handling
+jsonschema==4.19.0
+
+# Testing framework
+pytest==7.4.2
+
+# Development tools
+python-dotenv==1.0.0
